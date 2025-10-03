@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clean Video Player Example</title>
+    <script
+      defer
+      data-domain="videomod.vercel.app"
+      src="https://plausible.io/js/script.pageview-props.tagged-events.js"
+    ></script>
+    <link id="cleanVideoPlayerStylesheet" rel="stylesheet" href="clean-video-player.css" />
+    <style>
+      body {
+        margin: 0;
+        padding: 20px;
+        background: #f5f5f5;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Clean Video Player</h1>
+
+      <!-- Example 1: Basic Usage -->
+      <h2>Basic Usage</h2>
+      <div
+        class="clean-video-player"
+        data-src="https://ia801903.us.archive.org/32/items/BigBuckBunny_328/BigBuckBunny_512kb.mp4"
+      ></div>
+
+      <!-- Example 2: With All Options -->
+      <h2>Advanced Usage</h2>
+      <div
+        class="clean-video-player"
+        data-src="https://archive.org/download/TheSpiritOf43_56/The_Spirit_of__43_512kb.mp4"
+        data-autoplay="true"
+        data-loop="false"
+        data-analytics="on"
+        data-retention-chart="on"
+        data-accent="#ff4300"
+        data-foreground="#ffff33"
+      ></div>
+      
+      <!-- add padding to the bottom of the page -->
+      <div style="height: 400px"></div>
+    </div>
+
+    <script src="clean-video-player.js"></script>
+  </body>
+</html>
